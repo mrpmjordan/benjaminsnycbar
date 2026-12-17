@@ -856,6 +856,9 @@ revealTargets.forEach(el => observer.observe(el));
 /* BENJAMINS_CENTRAL_PRICES */
 // Edit only these integer ARS values when menu prices change.
 window.BENJAMINS_PRICES = {
+  "french_toast": 12500,
+  "sugar_hill_chicken": 22000,
+  "coney_island_hot_dog": 10000,
   "medialuna": 1800,
   "espresso_medialuna": 5500,
   "24_hour_diner_omelette": 10000,
@@ -1121,7 +1124,27 @@ window.BENJAMINS_PRICES = {
 </section><div class="food-section" id="food">
 <span class="eyebrow">The Day Trade</span>
 <div class="section-head"><div class="section-head-icon">🍽️</div><div><h2>Benjamin's Kitchen</h2><div class="section-head-sub">New York classics · served all day</div></div></div>
+<div aria-label="Promociones" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin:0 0 36px;">
+<article style="border:1px solid #a8844a;background:#211711;padding:24px;color:#f7e8cc;">
+<h3 style="font-family:Georgia,serif;font-size:1.5rem;color:#e2bd79;margin:0 0 6px;"><span class="i18n-holder"><span class="i18n i18n-en">New York Breakfast</span><span class="i18n i18n-es">Desayuno neoyorquino</span><span class="i18n i18n-pt">Café da manhã nova-iorquino</span></span></h3>
+<p style="font-size:1.6rem;font-weight:700;color:#e2bd79;margin:0 0 12px;">$20.000</p>
+<p style="line-height:1.5;margin:0 0 10px;"><span class="i18n-holder"><span class="i18n i18n-en">Choose one plate, one drink and a coffee.</span><span class="i18n i18n-es">Un plato a elección, una bebida y un café.</span><span class="i18n i18n-pt">Um prato à escolha, uma bebida e um café.</span></span></p>
+<p style="line-height:1.5;margin:0 0 10px;"><span class="i18n-holder"><span class="i18n i18n-en">Options: Scrambled egg bagel, French Toast, smoked salmon bagel, tacos or omelet.</span><span class="i18n i18n-es">Opciones: Bagel de huevos revueltos, French Toast, Bagel de salmón ahumado, Tacos u Omelet.</span><span class="i18n i18n-pt">Opções: Bagel de ovos mexidos, French Toast, Bagel de salmão defumado, tacos ou omelete.</span></span></p>
+<p style="line-height:1.5;margin:0;"><span class="i18n-holder"><span class="i18n i18n-en">Mon–Fri 10:00–13:00 · Sat 12:00–15:00 · Sun 14:00–15:00</span><span class="i18n i18n-es">Lunes a viernes 10:00–13:00 · Sábado 12:00–15:00 · Domingo 14:00–15:00</span><span class="i18n i18n-pt">Segunda a sexta 10:00–13:00 · Sábado 12:00–15:00 · Domingo 14:00–15:00</span></span></p>
+</article>
+<article style="border:1px solid #a8844a;background:#211711;padding:24px;color:#f7e8cc;">
+<h3 style="font-family:Georgia,serif;font-size:1.5rem;color:#e2bd79;margin:0 0 6px;"><span class="i18n-holder"><span class="i18n i18n-en">New York Lunch</span><span class="i18n i18n-es">Almuerzo neoyorquino</span><span class="i18n i18n-pt">Almoço nova-iorquino</span></span></h3>
+<p style="font-size:1.6rem;font-weight:700;color:#e2bd79;margin:0 0 12px;">$30.000</p>
+<p style="line-height:1.5;margin:0 0 10px;"><span class="i18n-holder"><span class="i18n i18n-en">Choose one plate, one drink with or without alcohol and a coffee.</span><span class="i18n i18n-es">Un plato a elección, una bebida con o sin alcohol y un café a elección.</span><span class="i18n i18n-pt">Um prato à escolha, uma bebida com ou sem álcool e um café à escolha.</span></span></p>
+<p style="line-height:1.5;margin:0 0 10px;"><span class="i18n-holder"><span class="i18n i18n-en">Options: Pastrami Corned Beef, Club Sandwich, NYC Strip Steak Sandwich or Broadway Burger.</span><span class="i18n i18n-es">Opciones: Pastrami Corned Beef, Club Sandwich, NYC Strip Steak Sandwich o Broadway Burger.</span><span class="i18n i18n-pt">Opções: Pastrami Corned Beef, Club Sandwich, NYC Strip Steak Sandwich ou Broadway Burger.</span></span></p>
+<p style="line-height:1.5;margin:0;"><span class="i18n-holder"><span class="i18n i18n-en">Mon–Sat 12:00–16:00 · Sun 14:00–16:00</span><span class="i18n i18n-es">Lunes a sábado 12:00–16:00 · Domingo 14:00–16:00</span><span class="i18n i18n-pt">Segunda a sábado 12:00–16:00 · Domingo 14:00–16:00</span></span></p>
+</article>
+</div>
 <div class="food-grid">
+<article class="food-card"><div><h3 class="food-name">French Toast</h3><p class="food-desc">Tostadas francesas acompañadas con jarabe de maple, bacon, huevos revueltos y frutos rojos.</p></div><div class="food-price" data-price="french_toast">$12.500</div></article>
+<article class="food-card"><div><h3 class="food-name">Sugar Hill Chicken</h3><p class="food-desc">Pechuga de pollo con hierbas y gravy, pan de maíz, chauchas grilladas, puré de calabaza ahumada y tomate gratinado relleno de zucchini.</p></div><div class="food-price" data-price="sugar_hill_chicken">$22.000</div></article>
+<article class="food-card"><div><h3 class="food-name">NYC Strip Steak Sandwich</h3><p class="food-desc">Bife de chorizo, morrones, queso provoleta, rúcula y mayonesa de chili sobre pan ciabatta.</p></div><div class="food-price" data-price="nyc_strip_steak_sandwich">$35.000</div></article>
+<article class="food-card"><div><h3 class="food-name">Coney Island Hot Dog</h3><p class="food-desc">Salchicha premium con piel en pan artesanal, con mayonesa de palta, queso gratinado, cebolla morada, tomate y cilantro picado.</p></div><div class="food-price" data-price="coney_island_hot_dog">$10.000</div></article>
 <article class="food-card"><div><h3 class="food-name">Medialuna</h3><p class="food-desc">Medialuna argentina tradicional.</p></div><div class="food-price" data-price="medialuna">$1.800</div></article>
 <article class="food-card"><div><h3 class="food-name">Espresso + Medialuna</h3><p class="food-desc">Espresso con medialuna.</p></div><div class="food-price" data-price="espresso_medialuna">$5.500</div></article>
 <article class="food-card"><div><h3 class="food-name">24 Hour Diner Omelette</h3><p class="food-desc">3 huevos, queso, tomate, cebolla y hash browns.</p></div><div class="food-price" data-price="24_hour_diner_omelette">$10.000</div></article>
